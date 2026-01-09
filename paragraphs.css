@@ -1,0 +1,12 @@
+P{
+    border: 1px solid red;
+    width: 20%;
+    display: inline-block;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    text-align: justify;
+    font-family: comicSons 'Courier New', Courier, monospace;
+    color: white;
+    background:linear-gradient(50deg, rgb(222, 40, 40), rgb(27, 102, 27));
+}
